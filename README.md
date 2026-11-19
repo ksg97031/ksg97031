@@ -3,9 +3,9 @@
 
 ### ⚡ Recent Activity
 <!--START_SECTION:activity-->
-1. 🗣 Commented on [#3471](https://github.com/owasp-noir/noir/issues/3471#issuecomment-6704547290) in [owasp-noir/noir](https://github.com/owasp-noir/noir)
-2. 🔒 Closed issue [#3471](https://github.com/owasp-noir/noir/issues/3471) in [owasp-noir/noir](https://github.com/owasp-noir/noir)
-3. ❌ Merged PR [#3534](undefined) in [owasp-noir/noir](https://github.com/owasp-noir/noir)
+1. 🔒 Closed issue [#3471](https://github.com/owasp-noir/noir/issues/3471) in [owasp-noir/noir](https://github.com/owasp-noir/noir)
+2. ❌ Merged PR [#3534](undefined) in [owasp-noir/noir](https://github.com/owasp-noir/noir)
+3. ❌ Closed PR [#3524](undefined) in [owasp-noir/noir](https://github.com/owasp-noir/noir)
 4. ❌ Closed PR [#3524](undefined) in [owasp-noir/noir](https://github.com/owasp-noir/noir)
 5. ❌ Closed PR [#3524](undefined) in [owasp-noir/noir](https://github.com/owasp-noir/noir)
 6. 💪 Opened PR [#3524](undefined) in [owasp-noir/noir](https://github.com/owasp-noir/noir)
