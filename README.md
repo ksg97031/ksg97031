@@ -3,10 +3,10 @@
 
 ### ⚡ Recent Activity
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#4383](https://github.com/owasp-noir/noir/pull/4383) in [owasp-noir/noir](https://github.com/owasp-noir/noir)
-2. 💪 Opened PR [#4383](https://github.com/owasp-noir/noir/pull/4383) in [owasp-noir/noir](https://github.com/owasp-noir/noir)
-3. 🎉 Merged PR [#4381](https://github.com/owasp-noir/noir/pull/4381) in [owasp-noir/noir](https://github.com/owasp-noir/noir)
-4. 🎉 Merged PR [#4380](https://github.com/owasp-noir/noir/pull/4380) in [owasp-noir/noir](https://github.com/owasp-noir/noir)
+1. ℹ️ Labeled issue [#4619](https://github.com/owasp-noir/noir/issues/4619) in [owasp-noir/noir](https://github.com/owasp-noir/noir)
+2. ❗ Opened issue [#4619](https://github.com/owasp-noir/noir/issues/4619) in [owasp-noir/noir](https://github.com/owasp-noir/noir)
+3. 🎉 Merged PR [#4618](https://github.com/owasp-noir/noir/pull/4618) in [owasp-noir/noir](https://github.com/owasp-noir/noir)
+4. 💪 Opened PR [#4618](https://github.com/owasp-noir/noir/pull/4618) in [owasp-noir/noir](https://github.com/owasp-noir/noir)
 5. 💪 Opened PR [#4381](https://github.com/owasp-noir/noir/pull/4381) in [owasp-noir/noir](https://github.com/owasp-noir/noir)
 6. 💪 Opened PR [#4380](https://github.com/owasp-noir/noir/pull/4380) in [owasp-noir/noir](https://github.com/owasp-noir/noir)
 7. 🔒 Closed issue [#4378](https://github.com/owasp-noir/noir/issues/4378) in [owasp-noir/noir](https://github.com/owasp-noir/noir)
